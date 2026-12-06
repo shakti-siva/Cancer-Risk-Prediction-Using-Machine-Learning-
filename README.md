@@ -152,12 +152,10 @@ Run `cancer_risk_prediction.ipynb` cell by cell.
 - Develop a web-based interface.
 - Evaluate probability calibration and clinically appropriate decision thresholds.
 
-## 👩‍💻 Author
 
-**Your Name**
+## 👩‍💻 Authors
 
-[GitHub Profile](YOUR_GITHUB_PROFILE_LINK)
+- **Shakti Sivakumar**
+- **Sivaranjani G.**
 
 ---
-
-⭐ If you find this project interesting, feel free to explore the repository!
